@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 230" width="420" height="230" role="img" aria-label="Tensegrity ankle control">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#f0f6fc}.m{fill:#c9d1d9}.o{fill:#fb923c;font-weight:700}
+.g{transform-origin:150px 0;animation:g 1.4s ease-out both}@keyframes g{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.g{animation:none}}</style>
+<rect x="1" y="1" width="418" height="228" rx="12" fill="#0d1117" stroke="#c2570c" stroke-width="2"/>
+<text x="24" y="42" font-size="22" font-weight="700">Tensegrity ankle control</text><text class="m" x="24" y="68" font-size="15">ROS 2, CANopen, Maxon EPOS4, dual IMU</text>
+<circle cx="38" cy="108" r="12" fill="#fb923c" stroke="#fb923c" stroke-width="2.5"/><circle cx="72" cy="108" r="12" fill="#fb923c" stroke="#fb923c" stroke-width="2.5"/><circle cx="106" cy="108" r="12" fill="#fb923c" stroke="#fb923c" stroke-width="2.5"/><circle cx="140" cy="108" r="12" fill="#fb923c" stroke="#fb923c" stroke-width="2.5"/><circle cx="174" cy="108" r="12" fill="none" stroke="#fb923c" stroke-width="2.5"/><text x="212" y="114" font-size="15">4 of 5 runs passed</text><text x="24" y="156" font-size="15">Pre-swing pitch hold, final error ≤ 0.20°</text><text class="o" x="24" y="208" font-size="16">See it on my portfolio →</text></svg>
